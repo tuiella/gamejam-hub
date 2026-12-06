@@ -9,7 +9,7 @@
 
 ## 저작권
 
-© 2026 Risarena. 모든 권리 보유(All rights reserved).
+© 2026 301스튜디오. 모든 권리 보유(All rights reserved).
 
 이 저장소의 페이지와 이미지는 열람용으로 공개합니다. 허락 없이 복제, 수정, 재배포할 수 없습니다.
 `fonts/`의 글꼴(HS HYOSUNG, JetBrains Mono, Pretendard)은 각 폴더에 든 라이선스를 따릅니다.
